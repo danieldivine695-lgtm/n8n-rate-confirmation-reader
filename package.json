@@ -1,0 +1,12 @@
+{
+  "name": "n8n-rate-confirmation-reader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reads freight rate confirmation PDFs, checks dates and totals, and sends clean loads to the TMS.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
